@@ -9,7 +9,9 @@ class Fiche(ctk.CTkFrame):
         super().__init__(parent)
         # Crée le path pour avoir l'image de fond d'écran
         image_path = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent)) / "96431.png"
+        # Crée l'image
         image = Image.open(image_path)
+        # Crée l'instance de fond d'écran
         self.fond_ecran = ctk.CTkImage(light_image=image,dark_image=image,size=(1200,700))
 
         self.bg_label = ctk.CTkLabel(self, text="", image=self.fond_ecran)
