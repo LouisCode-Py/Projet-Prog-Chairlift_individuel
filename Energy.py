@@ -25,6 +25,7 @@ class Energy:
 
     # Calcule poids des chaises individuelles
     def poidsC(self):
+        # Dictionnaire de poids de chaise par capacitée
         weightChairDic = {0:0,1:45.35924,2:68.03886,3:79.37866,4:226.7962,5:260,6:589.6701,7:700,8:1000}
         size = self.__chairlift.obtenirNombreDePersonnesParChaise()
         self.__singleChairWeight = weightChairDic[size]
