@@ -68,6 +68,10 @@ class BarGraph(tk.Frame):
                 # Change la hauteur de chaque barre
                 self.axis.barh(x, y,height=15, label=titre)
                 self.axis.legend()
+
+            elif param_obs == "vitesse":
+                x,y=donnee.T
+                self.axis.barh(x,y,height=0.05,label=titre)
             
             else:
                 x,y = donnee.T
