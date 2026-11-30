@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 
 
-class Fiche(ctk.CTkFrame):
+class FenetreAccueil(ctk.CTkFrame):
     def __init__(self,parent,continuer):
         super().__init__(parent)
         # Crée le path pour avoir l'image de fond d'écran
